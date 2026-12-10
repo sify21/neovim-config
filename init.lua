@@ -23,4 +23,4 @@ vim.pack.add({
 
 require('mini.misc').setup()
 require('nvim-treesitter').install({ 'rust', 'javascript', 'go', 'java', 'lua', 'markdown', 'python' })
-vim.lsp.enable({ 'gopls', 'rust_analyzer' })
+vim.lsp.enable({ 'gopls', 'rust_analyzer', 'pyrefly' })
