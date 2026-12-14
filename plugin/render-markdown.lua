@@ -28,6 +28,7 @@ MiniMisc.safely('filetype:markdown,rmd,quarto,vimwiki', function()
         },
         max_height_window_percentage = 150,
     })
+    -- MiniMisc.safely 负责一次性 setup() 插件，after/ftplugin/ 负责每次为新打开的 Buffer 绑定 buffer = true 的局部快捷键K
     require("diagram").setup({
           integrations = {
               require("diagram.integrations.markdown"),
