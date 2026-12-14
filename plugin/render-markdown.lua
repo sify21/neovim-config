@@ -41,5 +41,5 @@ MiniMisc.safely('filetype:markdown,rmd,quarto,vimwiki', function()
               },
           },
     })
-    vim.keymap.set('n', 'K', function () require("diagram").show_diagram_hover() end, { desc = 'Show diagram in new tab' })
+
 end)
